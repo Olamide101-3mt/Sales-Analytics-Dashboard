@@ -1,8 +1,5 @@
-export default function DashboardPage() {
-  return (
-    <main>
-      <h1>Sales Analytics Dashboard</h1>
-      <p>Welcome to your sales dashboard.</p>
-    </main>
-  );
+import { redirect } from "next/navigation";
+
+export default function Home() {
+  redirect("/dashboard");
 }
